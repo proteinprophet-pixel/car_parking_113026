@@ -1,0 +1,6 @@
+{
+  "name": "내 차 위치",
+  "description": "스마트폰 GPS 좌표, 층수/구역 메모, 주차 기둥 사진으로 내 차 주차 위치를 저장하고 지도 앱 도보 길찾기로 바로 안내하는 야외 고대비 주차 도우미 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

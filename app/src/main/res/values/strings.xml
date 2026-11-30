@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">내 차 위치</string>
+    <string name="app_subtitle">OUTDOOR HIGH-CONTRAST PARKING LOCATOR</string>
+
+    <string name="action_save_parking">현재 주차 위치 저장</string>
+    <string name="action_save_new_parking">새 위치로 다시 저장</string>
+    <string name="action_navigate_to_car">내 차 위치 길찾기</string>
+    <string name="action_take_pillar_photo">기둥 사진 찍기</string>
+    <string name="action_retake_pillar_photo">기둥 사진 다시 찍기</string>
+    <string name="action_edit_memo">층수/구역 메모 수정</string>
+    <string name="action_clear_parking">출차 완료 (초기화)</string>
+    <string name="action_confirm_save">이 위치로 저장</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_close">닫기</string>
+    <string name="action_delete_photo">사진 삭제</string>
+
+    <string name="status_parked_badge">주차 위치 저장됨</string>
+    <string name="status_empty_badge">저장된 위치 없음</string>
+    <string name="status_fetching_gps">GPS 위성 신호 수신 중…</string>
+
+    <string name="empty_title">아직 저장된 주차 위치가 없습니다</string>
+    <string name="empty_description">주차를 마친 뒤 아래 노란색 버튼을 누르면 현재 GPS 좌표, 시각, 층수/구역 메모를 바로 저장합니다.</string>
+
+    <string name="label_saved_time">저장 시각</string>
+    <string name="label_elapsed_time">경과 시간</string>
+    <string name="label_gps_coords">GPS 좌표 (위도 / 경도)</string>
+    <string name="label_floor_zone_memo">층수 / 구역 메모</string>
+    <string name="label_pillar_photo">주차 기둥 사진 메모</string>
+    <string name="label_no_memo">메모 없음 (예: 지하 2층 B구역)</string>
+    <string name="label_no_photo">기둥 번호나 주변 표지판을 찍어두면 지하 주차장에서도 쉽게 찾을 수 있습니다.</string>
+
+    <string name="memo_dialog_title">주차 위치 메모 입력</string>
+    <string name="memo_hint">예: 지하 2층 B구역 14번 기둥</string>
+    <string name="memo_quick_chips_label">자주 쓰는 층 · 구역 빠른 선택</string>
+
+    <string name="map_chooser_title">도보 길찾기 지도 선택</string>
+    <string name="map_kakaomap">카카오맵 도보 길찾기</string>
+    <string name="map_navermap">네이버 지도 도보 길찾기</string>
+    <string name="map_googlemaps">구글 지도 도보 길찾기</string>
+    <string name="map_system_chooser">설치된 다른 지도 앱으로 열기</string>
+
+    <string name="cd_hero_parking">주차 위치 안내 일러스트</string>
+    <string name="cd_pillar_photo">저장된 주차 기둥 사진</string>
+    <string name="cd_fullscreen_photo">확대된 주차 기둥 사진</string>
+    <string name="cd_gps_icon">GPS 위치 아이콘</string>
+    <string name="cd_navigation_icon">도보 길찾기 아이콘</string>
+    <string name="cd_camera_icon">카메라 아이콘</string>
+    <string name="cd_edit_icon">메모 수정 아이콘</string>
+    <string name="cd_history_icon">최근 주차 기록 아이콘</string>
+
+    <string name="history_title">최근 주차 기록</string>
+    <string name="history_empty">최근 주차 기록이 없습니다.</string>
+
+    <string name="error_location_permission_denied">정확한 주차 위치 저장을 위해 위치 권한이 필요합니다.</string>
+    <string name="error_camera_permission_denied">기둥 사진 촬영을 위해 카메라 권한이 필요합니다.</string>
+    <string name="error_location_unavailable">현재 GPS 위치를 가져올 수 없습니다. 실외나 신호가 잡히는 곳에서 다시 시도해 주세요.</string>
+    <string name="error_no_map_app">지도 앱을 실행할 수 없습니다. 웹 지도로 연결합니다.</string>
+</resources>
